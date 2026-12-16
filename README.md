@@ -18,6 +18,9 @@ It runs on iOS, Android and the web from one codebase.
 
 ## Run it
 
+The source folders are in this repository as two archives. Unzip `src.zip` and `assets.zip` in
+the project folder first, so that `src/` and `assets/` sit beside `package.json`.
+
 ```bash
 npm install
 npx expo start
